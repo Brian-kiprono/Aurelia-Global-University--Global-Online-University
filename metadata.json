@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia Global University",
+  "description": "A complete global online university learning ecosystem with dedicated Student, Instructor, and Administrator workspaces, verifiable certificates, and Supabase PostgreSQL + RLS architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

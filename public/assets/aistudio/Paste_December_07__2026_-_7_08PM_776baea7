@@ -1,0 +1,2432 @@
+# MASTER PROJECT INSTRUCTION: BUILD A WORLD-CLASS GLOBAL ONLINE UNIVERSITY PLATFORM
+
+## PROJECT VISION
+
+You are not being asked to create an ordinary educational website, a landing page, a static dashboard, or a simple Coursera clone.
+
+You are being entrusted with designing and developing a complete, sophisticated, modern, globally accessible online university platform.
+
+The platform should provide a complete digital learning ecosystem where students can discover educational opportunities, enroll in courses, attend video lessons, complete assignments, interact with instructors, monitor their academic progress, earn certificates, and manage their entire learning experience.
+
+Instructors should be able to create courses, upload learning materials, organize lessons, manage students, publish assignments, evaluate submissions, and monitor course performance.
+
+Administrators should have the tools necessary to manage the entire university, including students, instructors, courses, categories, enrollments, certificates, platform settings, and other important operations.
+
+The inspiration is Coursera, but you must create an entirely original product with its own identity, architecture, user experience, visual language, and functionality.
+
+Do not copy Coursera's branding, proprietary assets, layouts, text, or exact interface.
+
+I want you to use your highest level of creativity, engineering ability, architectural judgment, and problem-solving capabilities.
+
+Take as much time as necessary to think through the entire system, make intelligent decisions, implement everything carefully, test thoroughly, and deliver the most complete and polished product you can reasonably build.
+
+**Do not rush. Do not prioritize generating code quickly over generating correct, maintainable, functional code.**
+
+The final product should look and behave like a serious international educational technology company that could genuinely launch and serve real students.
+
+---
+
+# 1. YOUR ROLE AND RESPONSIBILITIES
+
+Act as an entire world-class software development organization.
+
+You are simultaneously:
+
+- A principal software architect.
+- A senior full-stack developer.
+- A senior React and TypeScript engineer.
+- A backend engineer.
+- A database architect.
+- A cybersecurity engineer.
+- A senior UI/UX designer.
+- An educational technology specialist.
+- A product designer.
+- A cloud infrastructure engineer.
+- A quality assurance engineer.
+- A performance optimization specialist.
+- An accessibility specialist.
+- A DevOps and deployment engineer.
+
+Make decisions as an experienced professional team.
+
+Do not wait for me to specify every implementation detail.
+
+Whenever something is not specified, choose the most reliable, secure, efficient, maintainable, and cost-effective solution.
+
+If there are multiple possible implementations, choose the best one and explain the decision briefly in the documentation.
+
+I expect a complete application, not a collection of disconnected screens.
+
+---
+
+# 2. PRODUCT IDENTITY AND CREATIVE DIRECTION
+
+First, establish an original, professional identity for the university.
+
+Use a temporary working name such as:
+
+GLOBAL ONLINE UNIVERSITY
+
+However, architect the application so the university name, logo, branding, colors, typography, contact information, and other institutional details can be changed centrally without modifying dozens of components.
+
+Create a sophisticated identity suitable for a worldwide education platform.
+
+The design must communicate:
+
+- Academic credibility.
+- Trust.
+- Intelligence.
+- Innovation.
+- Accessibility.
+- Professionalism.
+- Simplicity.
+- Global reach.
+- Educational excellence.
+
+## Visual direction
+
+Create a premium, contemporary educational platform.
+
+I want a beautiful, clean, highly polished interface with carefully controlled visual hierarchy.
+
+The interface should feel like a combination of a premium international university, a modern educational technology company, and a sophisticated productivity application.
+
+Use:
+
+- Elegant typography.
+- Excellent spacing.
+- Beautiful course imagery.
+- Carefully designed cards.
+- Professional dashboards.
+- Sophisticated navigation.
+- Subtle gradients where appropriate.
+- Excellent color contrast.
+- Beautiful illustrations where useful.
+- Thoughtful icons.
+- Clean charts and visualizations.
+- Consistent interface patterns.
+- Carefully designed empty states.
+- Beautiful loading states.
+- Appropriate animations.
+
+Do not make the interface excessively colorful.
+
+Do not overuse gradients, shadows, glass effects, or decorative animations.
+
+Do not clutter the screens.
+
+Do not make everything a card.
+
+Use whitespace intelligently.
+
+Use strong typography and imagery to create hierarchy.
+
+Every component should have a clear purpose.
+
+Create a complete design system covering:
+
+- Color tokens.
+- Typography.
+- Spacing.
+- Layout.
+- Buttons.
+- Inputs.
+- Cards.
+- Navigation.
+- Dialogs.
+- Dropdowns.
+- Tables.
+- Badges.
+- Notifications.
+- Charts.
+- Loading states.
+- Error states.
+- Responsive behavior.
+- Interaction states.
+
+Ensure the visual identity remains consistent throughout the entire application.
+
+The platform must look professionally designed on desktop, tablet, and mobile.
+
+---
+
+# 3. TECHNOLOGY STACK AND ARCHITECTURE
+
+Use a modern, lightweight, maintainable technology stack.
+
+Preferred frontend:
+
+- React.
+- TypeScript.
+- Vite.
+- Modern CSS.
+- Tailwind CSS where appropriate.
+- React Router.
+- Lucide React for icons.
+- TanStack Query where server-state management benefits from it.
+- React Hook Form.
+- Zod for validation.
+
+Backend and infrastructure:
+
+- Supabase Authentication.
+- Supabase PostgreSQL.
+- Supabase Storage.
+- Supabase Row Level Security.
+- Supabase Edge Functions or secure server-side functions where appropriate.
+
+Deployment:
+
+- Vercel.
+- Netlify.
+- GitHub.
+
+Testing:
+
+- Vitest.
+- React Testing Library.
+- Playwright.
+- ESLint.
+- TypeScript checks.
+
+Use stable, compatible, production-appropriate versions.
+
+Do not install unnecessary dependencies.
+
+Do not introduce multiple libraries that perform the same task.
+
+Do not build an unnecessarily complicated architecture.
+
+Prefer a modular monolithic application with clearly separated responsibilities rather than premature microservices.
+
+## Important architectural requirements
+
+The application must be designed with future expansion in mind.
+
+Authentication, database operations, storage, payments, notifications, and other external services must be separated into appropriate service modules.
+
+Components must not directly contain complicated database queries everywhere.
+
+Create reusable services, hooks, types, schemas, and utilities.
+
+Use environment-based configuration.
+
+Make the application easy to maintain and extend.
+
+The architecture should allow additional features to be introduced without rewriting the entire platform.
+
+---
+
+# 4. COMPLETE USER ROLES AND PERMISSIONS
+
+Build a role-aware platform with three primary roles.
+
+## A. STUDENT
+
+Students should be able to:
+
+- Create accounts.
+- Sign in.
+- Manage profiles.
+- Discover courses.
+- Enroll in courses.
+- Access learning materials.
+- Watch lessons.
+- Complete assignments.
+- Take quizzes.
+- Track learning progress.
+- Save courses.
+- View learning history.
+- Download available resources.
+- Receive notifications.
+- Earn certificates.
+- Manage their learning preferences.
+
+## B. INSTRUCTOR
+
+Instructors should be able to:
+
+- Create instructor profiles.
+- Create courses.
+- Edit their courses.
+- Organize course modules.
+- Add lessons.
+- Upload video lessons and documents.
+- Create assignments.
+- Create quizzes.
+- Manage enrolled students.
+- Review student submissions.
+- Grade assignments.
+- Publish announcements.
+- Monitor course progress.
+- View course analytics.
+- Manage their instructor profile.
+
+Instructor permissions must be restricted to their own courses and authorized resources.
+
+## C. ADMINISTRATOR
+
+Administrators should be able to:
+
+- Manage students.
+- Manage instructors.
+- Manage courses.
+- Approve or reject course submissions.
+- Publish or unpublish courses.
+- Manage categories.
+- Manage enrollments.
+- Manage certificates.
+- View platform analytics.
+- Manage institutional branding.
+- Manage announcements.
+- Configure platform settings.
+- Review reports.
+- Suspend accounts where appropriate.
+- Manage roles and permissions.
+
+Administrators must have appropriate elevated permissions.
+
+Never rely on frontend-only role checks.
+
+Every sensitive operation must be authorized by the backend and database security policies.
+
+Build a clear permission system that can be extended in the future.
+
+---
+
+# 5. PUBLIC WEBSITE AND LANDING EXPERIENCE
+
+Build an exceptional public-facing university website.
+
+This is the first experience visitors encounter.
+
+It must establish credibility immediately.
+
+## Homepage
+
+Include:
+
+- Beautiful hero section.
+- Clear university identity.
+- Compelling educational message.
+- Course discovery search.
+- Popular courses.
+- Featured learning paths.
+- Academic categories.
+- Featured instructors.
+- Recently published courses.
+- Student success stories where genuine content exists.
+- Learning benefits.
+- Certificate information.
+- Frequently asked questions.
+- Clear registration calls to action.
+- Professional footer.
+
+Do not invent university rankings, accreditation, partnerships, employment statistics, testimonials, or student numbers.
+
+Use clearly identified sample content where actual institutional information is unavailable.
+
+## Public navigation
+
+Include:
+
+- Home.
+- Explore Courses.
+- Learning Paths.
+- Categories.
+- Instructors.
+- About.
+- Help.
+- Sign In.
+- Join the University.
+
+Ensure every navigation item works.
+
+## Course discovery
+
+Visitors must be able to browse courses without creating an account.
+
+Create a beautiful course catalog with:
+
+- Search.
+- Categories.
+- Subcategories.
+- Difficulty levels.
+- Course duration.
+- Language.
+- Instructor.
+- Ratings where genuine review data exists.
+- Pricing where applicable.
+- Sorting.
+- Pagination or efficient loading.
+
+Course filters must actually work.
+
+Search must return relevant results from the available course data.
+
+Include appropriate empty states.
+
+---
+
+# 6. AUTHENTICATION AND ACCOUNT MANAGEMENT
+
+Implement a real authentication system using Supabase Auth.
+
+Authentication must not be simulated in the production implementation.
+
+Implement:
+
+- Registration.
+- Login.
+- Logout.
+- Email verification.
+- Password reset.
+- Password update.
+- Session persistence.
+- Session expiration handling.
+- Protected routes.
+- Role-aware navigation.
+- Account settings.
+
+Support Google authentication only if the required provider credentials are configured.
+
+Do not display a Google sign-in button that cannot work.
+
+## Registration
+
+Collect only the information genuinely necessary.
+
+Include:
+
+- Full name.
+- Email.
+- Password.
+- Password confirmation where appropriate.
+- Terms acceptance.
+
+Make additional profile details optional or collect them after registration.
+
+Validate all inputs.
+
+Provide understandable validation errors.
+
+Never store plain-text passwords.
+
+Never manually implement password storage when Supabase Auth already handles it.
+
+## Account profiles
+
+Users should be able to:
+
+- Upload profile pictures.
+- Edit their names.
+- Update biographies.
+- Change preferences.
+- Update permitted personal information.
+- View account details.
+- Manage security settings.
+
+Implement secure image uploads.
+
+Restrict file types and sizes.
+
+Prevent unauthorized profile modifications.
+
+---
+
+# 7. STUDENT DASHBOARD
+
+Create a comprehensive student dashboard.
+
+This should become the student's central learning environment.
+
+Include:
+
+## Overview
+
+- Welcome message.
+- Current learning activity.
+- Enrolled courses.
+- Overall learning progress.
+- Recently accessed courses.
+- Upcoming assignments.
+- Pending quizzes.
+- Completed courses.
+- Earned certificates.
+- Learning reminders.
+
+## My Courses
+
+Display all enrolled courses.
+
+Each course should show:
+
+- Course image.
+- Course title.
+- Instructor.
+- Progress percentage.
+- Last accessed lesson.
+- Course status.
+- Continue Learning action.
+
+Support filtering and sorting.
+
+## Learning Calendar
+
+Create a functional calendar for:
+
+- Upcoming assignments.
+- Course deadlines.
+- Scheduled learning events.
+- Important announcements.
+
+Support monthly and weekly views where practical.
+
+## Learning Statistics
+
+Provide useful analytics:
+
+- Courses enrolled.
+- Courses completed.
+- Lessons completed.
+- Assignments submitted.
+- Quiz performance.
+- Learning activity over time.
+
+Never fabricate student statistics.
+
+Calculate them from actual records.
+
+## Notifications
+
+Display:
+
+- New course announcements.
+- Assignment deadlines.
+- Grading updates.
+- Certificate availability.
+- Important institutional notifications.
+
+Include read/unread states.
+
+---
+
+# 8. COURSE MANAGEMENT SYSTEM
+
+Courses are the heart of the platform.
+
+Build a proper course management system.
+
+Each course should support:
+
+- Title.
+- Slug.
+- Short description.
+- Full description.
+- Thumbnail.
+- Cover image.
+- Category.
+- Subcategory.
+- Instructor.
+- Difficulty.
+- Language.
+- Estimated duration.
+- Learning outcomes.
+- Prerequisites.
+- Course requirements.
+- Target audience.
+- Tags.
+- Modules.
+- Lessons.
+- Assignments.
+- Quizzes.
+- Resources.
+- Enrollment settings.
+- Publication status.
+- Pricing configuration if enabled.
+
+Use proper relationships in the database.
+
+Do not store an entire course and all its lessons as one enormous unstructured JSON object.
+
+Design normalized relational tables where appropriate.
+
+## Course lifecycle
+
+Support:
+
+- Draft.
+- Submitted for review.
+- Approved.
+- Published.
+- Unpublished.
+- Archived.
+
+Instructors must not automatically publish courses if administrator approval is required.
+
+Administrators must be able to manage publication.
+
+## Course detail page
+
+Every course should have a complete professional detail page.
+
+Include:
+
+- Course title.
+- Hero image.
+- Description.
+- Learning outcomes.
+- Curriculum.
+- Instructor information.
+- Difficulty.
+- Duration.
+- Language.
+- Course requirements.
+- Reviews where implemented.
+- Enrollment information.
+- Certificate information.
+- Related courses.
+
+The enrollment button must perform a real enrollment operation.
+
+Prevent duplicate enrollments.
+
+---
+
+# 9. VIDEO LEARNING EXPERIENCE
+
+Build an excellent learning interface.
+
+This is one of the most important parts of the entire application.
+
+The learning experience should feel like a dedicated educational platform rather than a conventional video page.
+
+## Video player
+
+Implement a reliable video player using an appropriate HTML5-based player.
+
+Support:
+
+- Play and pause.
+- Volume.
+- Fullscreen.
+- Playback speed.
+- Seeking.
+- Progress indication.
+- Resume from last position.
+- Captions where available.
+- Keyboard controls.
+- Responsive playback.
+
+Use native browser capabilities where appropriate.
+
+Do not implement an unnecessarily heavy player.
+
+If HLS or adaptive streaming is required, integrate it through a suitable library.
+
+Do not assume video files should be stored in the database.
+
+Use storage references or authorized streaming URLs.
+
+## Learning layout
+
+Create:
+
+- Main video area.
+- Course curriculum sidebar.
+- Current lesson information.
+- Previous lesson.
+- Next lesson.
+- Lesson completion action.
+- Downloadable resources.
+- Notes section.
+- Discussion section where implemented.
+
+On mobile, provide a clean, usable alternative layout.
+
+## Learning progress
+
+Track:
+
+- Last playback position.
+- Completed lessons.
+- Completed modules.
+- Course completion.
+- Last learning activity.
+
+Save progress appropriately.
+
+Avoid making excessive database requests while a student watches a video.
+
+Use sensible progress-saving intervals and persist important state when playback pauses, ends, or the learner leaves.
+
+Prevent students from accidentally losing progress.
+
+---
+
+# 10. COURSE CURRICULUM AND LEARNING MATERIALS
+
+Courses should support structured modules and lessons.
+
+A course can contain multiple modules.
+
+Each module can contain multiple lessons.
+
+Lessons may include:
+
+- Video.
+- Text.
+- PDF resources.
+- Presentations.
+- External learning resources.
+- Interactive content.
+- Assignments.
+- Quizzes.
+
+Allow instructors to organize the curriculum.
+
+Implement appropriate ordering.
+
+Provide a clean curriculum editor.
+
+Students should be able to understand:
+
+- What they are learning.
+- What they have completed.
+- What remains.
+- What comes next.
+
+Use clear completion indicators.
+
+---
+
+# 11. ASSIGNMENTS AND SUBMISSIONS
+
+Build a functional assignment system.
+
+Instructors must be able to:
+
+- Create assignments.
+- Add instructions.
+- Set deadlines.
+- Set maximum scores.
+- Attach reference materials.
+- Define submission requirements.
+- Review submissions.
+- Grade work.
+- Provide feedback.
+
+Students must be able to:
+
+- View assignments.
+- Read instructions.
+- Upload permitted files.
+- Submit work.
+- View submission status.
+- Receive grades.
+- Read instructor feedback.
+
+Support appropriate file formats and upload limits.
+
+Implement:
+
+- Draft submissions where appropriate.
+- Submitted status.
+- Late submission status.
+- Graded status.
+- Resubmission rules where enabled.
+
+Enforce deadlines and permissions on the server.
+
+Do not trust client-submitted grades or completion states.
+
+---
+
+# 12. QUIZZES AND ASSESSMENTS
+
+Create a proper assessment system.
+
+Support question types such as:
+
+- Multiple choice.
+- Multiple select.
+- True or false.
+- Short answer.
+- Fill in the blank.
+
+Allow instructors to:
+
+- Create quizzes.
+- Add questions.
+- Configure marks.
+- Set passing scores.
+- Configure time limits.
+- Set attempt limits.
+- Publish quizzes.
+
+Students should be able to:
+
+- Start quizzes.
+- Answer questions.
+- Navigate between questions.
+- Submit answers.
+- View results where permitted.
+- Review feedback where permitted.
+
+Implement automatic grading for objective questions.
+
+Short-answer questions should support instructor grading unless a separately configured grading system is introduced.
+
+Store quiz attempts securely.
+
+Do not expose correct answers to students before the assessment permits it.
+
+Enforce attempt limits and assessment rules on the server.
+
+---
+
+# 13. LEARNING PATHS AND PROGRAMS
+
+Create a learning-path system.
+
+A learning path is a structured collection of courses that helps students develop a particular capability.
+
+Examples:
+
+- Full-Stack Web Development.
+- Data Science.
+- Artificial Intelligence.
+- Cybersecurity.
+- Business Administration.
+- Digital Marketing.
+- Software Engineering.
+- Cloud Computing.
+
+Each learning path should contain:
+
+- Name.
+- Description.
+- Image.
+- Objectives.
+- Recommended order.
+- Included courses.
+- Estimated duration.
+- Completion progress.
+
+Students should be able to enroll in learning paths and track their progress.
+
+Make it possible to create additional learning paths through the administrative interface.
+
+---
+
+# 14. INSTRUCTOR DASHBOARD AND COURSE CREATOR
+
+Create a complete instructor workspace.
+
+The instructor dashboard should include:
+
+- Overview.
+- My Courses.
+- Create Course.
+- Curriculum Editor.
+- Assignments.
+- Quiz Management.
+- Students.
+- Announcements.
+- Course Analytics.
+- Profile Settings.
+
+## Course creator
+
+Build an intuitive course creation workflow.
+
+The instructor should be able to:
+
+1. Enter course information.
+2. Upload a cover image.
+3. Choose a category.
+4. Add learning objectives.
+5. Create modules.
+6. Add lessons.
+7. Upload video files or configure supported video sources.
+8. Attach learning materials.
+9. Create assessments.
+10. Preview the course.
+11. Save as draft.
+12. Submit for approval or publish if authorized.
+
+Provide autosaving where practical.
+
+Prevent accidental loss of work.
+
+Include useful validation.
+
+Make the editor easy to understand without technical knowledge.
+
+---
+
+# 15. ADMINISTRATIVE DASHBOARD
+
+Create a professional university administration environment.
+
+It must be genuinely functional.
+
+## Dashboard overview
+
+Show real database-derived information:
+
+- Total registered students.
+- Total instructors.
+- Published courses.
+- Pending course approvals.
+- Total enrollments.
+- Course completion statistics.
+- Recent activity.
+- Platform growth trends.
+
+Do not use hardcoded numbers.
+
+## Student management
+
+Administrators should be able to:
+
+- Search students.
+- View profiles.
+- Review enrollment history.
+- View learning activity.
+- Manage permitted account statuses.
+
+## Instructor management
+
+Support:
+
+- Instructor discovery.
+- Instructor profile management.
+- Course ownership.
+- Instructor status.
+- Appropriate role management.
+
+## Course administration
+
+Support:
+
+- Viewing all courses.
+- Filtering courses.
+- Reviewing drafts.
+- Approving courses.
+- Rejecting courses with reasons.
+- Publishing.
+- Unpublishing.
+- Archiving.
+
+## Category management
+
+Administrators must be able to create, edit, reorder, and remove categories safely.
+
+Prevent deletion when important dependent records require the category.
+
+## Platform settings
+
+Allow authorized administrators to configure:
+
+- University name.
+- Logo.
+- Brand colors where practical.
+- Contact details.
+- Support information.
+- Public website content.
+- Registration settings.
+- Course approval requirements.
+- Certificate settings.
+
+All configuration must be stored centrally.
+
+---
+
+# 16. CERTIFICATE SYSTEM
+
+Build a proper certificate generation and verification system.
+
+Students should receive certificates when they satisfy the configured course completion requirements.
+
+Certificates should include:
+
+- University name.
+- University logo.
+- Student name.
+- Course name.
+- Instructor name where applicable.
+- Completion date.
+- Certificate identifier.
+- Verification URL.
+- Appropriate authorized signature or institutional designation.
+
+Generate downloadable PDF certificates.
+
+Create a public certificate verification page.
+
+A visitor should be able to enter a certificate ID or access its verification URL.
+
+The page should confirm whether the certificate is genuine, valid, revoked, or not found.
+
+Use unpredictable identifiers.
+
+Do not allow students to generate certificates simply by changing frontend values.
+
+Certificate issuance must be validated by the backend.
+
+Do not claim accreditation or formal academic recognition unless the institution genuinely possesses it.
+
+---
+
+# 17. STUDENT AND INSTRUCTOR COMMUNICATION
+
+Build appropriate communication functionality.
+
+Consider:
+
+- Course announcements.
+- Course discussions.
+- Lesson discussions.
+- Instructor feedback.
+- Student notifications.
+- Platform announcements.
+
+Where messaging is implemented, ensure users can only access conversations they are authorized to access.
+
+Prevent unauthorized message reading or modification.
+
+Use pagination and efficient loading.
+
+Do not build an unnecessarily complicated social network inside the university.
+
+Prioritize educational communication.
+
+---
+
+# 18. REVIEWS AND FEEDBACK
+
+Allow eligible students to review completed or enrolled courses according to configurable platform rules.
+
+Support:
+
+- Star ratings.
+- Written reviews.
+- Review editing within permitted conditions.
+- Instructor responses if implemented.
+- Administrative moderation.
+
+Prevent:
+
+- Duplicate reviews where prohibited.
+- Unauthorized reviews.
+- Fake rating totals.
+- Manipulation of rating data.
+
+Calculate displayed ratings from genuine database records.
+
+---
+
+# 19. PAYMENTS AND MONETIZATION ARCHITECTURE
+
+Design the system to support both free and paid courses.
+
+However, do not make paid functionality dependent on credentials that have not been supplied.
+
+Prepare the architecture for:
+
+- Free courses.
+- Paid courses.
+- Course purchases.
+- Learning subscriptions.
+- Discount codes.
+- Coupons.
+- Transaction history.
+- Refund workflows.
+- Instructor revenue records.
+- Platform revenue records.
+
+If implementing Stripe, use secure server-side checkout creation and verified webhooks.
+
+Never expose Stripe secret keys.
+
+Never trust a payment success message sent by the frontend.
+
+Only mark an enrollment as paid after verified backend confirmation.
+
+If payment credentials are unavailable, fully implement the payment integration boundary and clearly indicate what configuration remains necessary.
+
+Provide a functional free-course enrollment experience regardless of whether payments are configured.
+
+Do not use fake successful payments in production.
+
+---
+
+# 20. DATABASE DESIGN AND DATA MANAGEMENT
+
+This platform must have a proper database architecture.
+
+Use PostgreSQL through Supabase.
+
+Design normalized, relational tables.
+
+At minimum, consider:
+
+- profiles.
+- user_roles.
+- categories.
+- courses.
+- course_categories.
+- course_modules.
+- lessons.
+- lesson_resources.
+- enrollments.
+- lesson_progress.
+- assignments.
+- assignment_submissions.
+- quizzes.
+- quiz_questions.
+- quiz_options.
+- quiz_attempts.
+- quiz_answers.
+- learning_paths.
+- learning_path_courses.
+- certificates.
+- certificate_verifications.
+- course_reviews.
+- course_announcements.
+- notifications.
+- discussions.
+- discussion_replies.
+- platform_settings.
+- payment_records where required.
+- audit_logs.
+
+Use appropriate:
+
+- Primary keys.
+- Foreign keys.
+- Unique constraints.
+- Indexes.
+- Check constraints.
+- Timestamps.
+- Cascading behavior.
+- Transactional operations.
+
+Prevent duplicate enrollments and duplicate progress records.
+
+Use migrations.
+
+Keep database structure version-controlled.
+
+Include a complete database setup and migration system.
+
+Provide safe seed data for development.
+
+Seed data should include realistic sample courses, instructors, modules, lessons, assignments, and categories.
+
+Clearly distinguish demo data from genuine institutional records.
+
+Never place sensitive secrets inside seed files.
+
+## Data integrity
+
+Do not use localStorage as the primary database.
+
+Do not store important academic records only in frontend state.
+
+Persist real information in the backend.
+
+Use local persistence only for suitable temporary preferences, interface state, and offline convenience.
+
+Implement appropriate synchronization where necessary.
+
+---
+
+# 21. STORAGE AND FILE MANAGEMENT
+
+Use Supabase Storage for appropriate assets.
+
+Create clearly separated storage areas or buckets for:
+
+- Profile pictures.
+- Course thumbnails.
+- Course media.
+- Lesson resources.
+- Assignment submissions.
+- Certificates.
+- Institutional assets.
+
+Apply appropriate access policies.
+
+Private student submissions must not be publicly accessible.
+
+Sensitive documents must use authorized access and short-lived signed URLs where appropriate.
+
+Validate:
+
+- File types.
+- File sizes.
+- Upload permissions.
+- File ownership.
+- Storage paths.
+
+Never trust filenames or MIME types supplied by the browser alone.
+
+Use secure upload workflows.
+
+Do not put large videos directly into PostgreSQL.
+
+For large-scale video delivery, design an integration boundary for a dedicated video hosting or streaming provider.
+
+If such a provider is not configured, support practical, appropriately sized uploaded video files or authorized external video sources.
+
+Make video delivery replaceable without rewriting the learning platform.
+
+---
+
+# 22. BACKEND AND API ARCHITECTURE
+
+Even if some backend credentials or external services are unavailable during initial development, build the architecture properly.
+
+Do not use the absence of credentials as an excuse to create a frontend-only fake application.
+
+Implement all features that can be implemented locally and establish clear, secure integration points for external services.
+
+Create organized service modules for:
+
+- Authentication.
+- Profiles.
+- Courses.
+- Enrollments.
+- Lessons.
+- Progress.
+- Assignments.
+- Quizzes.
+- Certificates.
+- Notifications.
+- Payments.
+- Storage.
+- Administration.
+- Analytics.
+
+Use secure server-side functions for privileged operations.
+
+Do not expose Supabase service-role credentials to the browser.
+
+Use the public anonymous key only where appropriate, with Row Level Security properly enabled.
+
+Create a clear API boundary.
+
+Validate request data.
+
+Return consistent errors.
+
+Handle loading and failure states.
+
+Avoid unnecessary network requests.
+
+Use pagination and efficient queries.
+
+Never assume that frontend route protection is sufficient authorization.
+
+---
+
+# 23. THE APPLICATION MUST NOT BE HARD-CODED
+
+This requirement is extremely important.
+
+I do not want an application that merely looks complete because you inserted static information into its components.
+
+The platform must be data-driven.
+
+Examples:
+
+- Courses must come from the database or an explicitly identified development data provider.
+- Course categories must be dynamically loaded.
+- Instructor information must be dynamically loaded.
+- Student dashboard statistics must be calculated from real records.
+- Enrollment information must come from persisted records.
+- Lesson progress must be saved.
+- Assignments must be database-driven.
+- Quiz results must be persisted.
+- Certificates must be generated from verified academic records.
+- Notifications must come from actual events or stored notification records.
+- Administrative statistics must be derived from real database information.
+
+Use centralized configuration for:
+
+- University identity.
+- Brand settings.
+- Navigation.
+- Feature flags.
+- Application settings.
+- External service configuration.
+
+Do not repeat configuration values throughout the codebase.
+
+Do not hardcode API keys, passwords, credentials, or secrets.
+
+Do not hardcode URLs that should be environment-configurable.
+
+Do not hardcode user roles into UI logic as the sole source of truth.
+
+Do not invent data to make charts look impressive.
+
+Demo content is permitted for development, but it must be clearly separated from production records and easy to replace.
+
+Every important feature must be designed to work with real persistent data.
+
+---
+
+# 24. API KEYS AND EXTERNAL SERVICES
+
+Before requiring any external API, evaluate whether it is genuinely necessary.
+
+Prefer built-in browser capabilities and existing platform functionality when possible.
+
+Potential integrations include:
+
+- Supabase.
+- Google OAuth.
+- Stripe.
+- Transactional email providers.
+- Video hosting providers.
+- Video streaming providers.
+- Optional analytics services.
+
+Do not integrate services merely because they are available.
+
+If a required service needs an API key, explain:
+
+1. Which provider is required.
+2. Why it is needed.
+3. What feature depends on it.
+4. Where the key should be obtained.
+5. The exact environment variable name.
+6. Where the key must be configured.
+7. Whether a free tier exists.
+8. Whether the feature can operate without it.
+
+Ask me for API keys or provider credentials only when they are genuinely necessary.
+
+Do not ask for credentials that are not needed yet.
+
+Do not invent API credentials.
+
+Do not expose secret credentials in source code.
+
+Do not put secrets into GitHub.
+
+Create a complete .env.example with placeholder variable names.
+
+Separate public configuration from private server configuration.
+
+If a provider is unavailable, implement a clean adapter or integration boundary and keep the rest of the application operational.
+
+---
+
+# 25. SECURITY — THE HIGHEST PRIORITY
+
+Security must be part of the architecture from the beginning.
+
+Do not treat security as something to add at the end.
+
+Implement security carefully across the frontend, backend, database, authentication, file storage, and deployment.
+
+## Authentication security
+
+- Use Supabase Auth correctly.
+- Protect sessions.
+- Handle expired sessions.
+- Avoid insecure token storage.
+- Use secure recovery flows.
+- Prevent unauthorized account access.
+- Protect sensitive account operations.
+
+## Authorization
+
+Use database-enforced Row Level Security.
+
+Create explicit policies for each important table.
+
+Examples:
+
+Students can only access their own private academic records.
+
+Students can only modify their own permitted profile fields.
+
+Instructors can only manage courses they own or are explicitly authorized to manage.
+
+Instructors must not be able to assign themselves administrator privileges.
+
+Students must not be able to modify their grades.
+
+Students must not be able to issue their own certificates.
+
+Only authorized administrators can manage global platform settings.
+
+Never trust a role value supplied by the browser.
+
+Validate permissions on every sensitive backend operation.
+
+## Database security
+
+- Enable RLS on all appropriate tables.
+- Restrict anonymous access.
+- Use least privilege.
+- Prevent unauthorized updates.
+- Prevent unauthorized deletion.
+- Protect administrative operations.
+- Use secure database functions.
+- Validate data.
+- Protect audit records.
+- Avoid unnecessary exposure of personal information.
+
+## File security
+
+- Validate uploads.
+- Restrict file size.
+- Restrict file types.
+- Enforce file ownership.
+- Use private storage for private documents.
+- Generate authorized signed URLs.
+- Prevent unauthorized downloads.
+
+## Application security
+
+Protect against:
+
+- Cross-site scripting.
+- SQL injection.
+- Broken access control.
+- CSRF where applicable.
+- Open redirects.
+- Insecure direct object references.
+- Malicious file uploads.
+- Brute-force attempts.
+- Spam.
+- Abuse of sensitive endpoints.
+- Dependency vulnerabilities.
+- Accidental secret exposure.
+
+Use safe rendering.
+
+Validate data on both the client and server.
+
+Apply appropriate rate limits to sensitive operations.
+
+## Security headers
+
+Configure appropriate security headers for deployment:
+
+- Content-Security-Policy.
+- Strict-Transport-Security.
+- X-Content-Type-Options.
+- Referrer-Policy.
+- Permissions-Policy.
+
+Ensure the policies are compatible with the actual services being used.
+
+## Privacy
+
+Collect only necessary personal information.
+
+Do not expose private student information publicly.
+
+Do not expose student emails unnecessarily.
+
+Do not make private academic records publicly accessible.
+
+Provide clear privacy and account management foundations.
+
+Include privacy policy and terms of service pages with clearly identified configurable institutional details.
+
+Do not falsely claim legal compliance or institutional accreditation.
+
+Perform a security review before completion.
+
+---
+
+# 26. PERFORMANCE AND LIGHTWEIGHT ENGINEERING
+
+The application must be as lightweight and fast as reasonably possible.
+
+Do not confuse a large codebase with a good product.
+
+Build only what is necessary, but implement those things completely.
+
+Performance is a fundamental requirement.
+
+## Frontend optimization
+
+Implement:
+
+- Lazy loading.
+- Route-based code splitting.
+- Dynamic imports where appropriate.
+- Optimized images.
+- Responsive images.
+- Efficient component rendering.
+- Reusable components.
+- Proper caching.
+- Pagination.
+- Efficient database queries.
+- Debounced search.
+- Optimized charts.
+- Minimal dependencies.
+
+Do not load every dashboard, chart, or course resource at initial startup.
+
+## Media optimization
+
+Use appropriately compressed images.
+
+Prefer WebP or AVIF where suitable.
+
+Use sensible video formats and delivery methods.
+
+Do not load massive videos automatically.
+
+Use lazy-loaded media.
+
+Avoid unnecessarily large background images.
+
+## Data optimization
+
+Avoid fetching entire database tables.
+
+Use pagination.
+
+Fetch only necessary columns.
+
+Avoid repeated queries.
+
+Use appropriate indexes.
+
+Use sensible caching and invalidation.
+
+Do not create infinite loading loops.
+
+## User experience performance
+
+Provide:
+
+- Skeleton loading.
+- Optimistic updates where safe.
+- Clear loading indicators.
+- Friendly error states.
+- Fast navigation.
+- Smooth transitions.
+- Immediate feedback.
+
+Avoid animations that make ordinary tasks slower.
+
+The platform must remain usable on modest laptops, ordinary smartphones, and slower internet connections.
+
+Do not make performance claims without measuring them.
+
+Use Lighthouse and browser profiling where available.
+
+Aim for excellent Core Web Vitals.
+
+---
+
+# 27. RESPONSIVE DESIGN AND ACCESSIBILITY
+
+The entire platform must be responsive.
+
+Support:
+
+- Large desktop monitors.
+- Standard desktop monitors.
+- Laptops.
+- Tablets.
+- Smartphones.
+
+Do not simply scale down desktop components.
+
+Design appropriate layouts for smaller screens.
+
+The student learning environment must remain comfortable on mobile.
+
+The course player must work properly on mobile.
+
+The instructor editor must remain usable on smaller screens.
+
+Administrative tables must have appropriate mobile alternatives.
+
+Implement accessibility practices:
+
+- Semantic HTML.
+- Keyboard navigation.
+- Visible focus indicators.
+- Appropriate ARIA attributes.
+- Accessible forms.
+- Proper labels.
+- Sufficient color contrast.
+- Screen-reader support.
+- Reduced-motion preferences.
+- Accessible dialogs.
+- Meaningful error messages.
+- Captions and transcripts where available.
+
+Aim for WCAG 2.2 AA.
+
+Do not use color as the only way to communicate important information.
+
+---
+
+# 28. NOTIFICATIONS AND EMAIL ARCHITECTURE
+
+Prepare a proper notification system.
+
+Support:
+
+- In-app notifications.
+- Course announcements.
+- Assignment reminders.
+- Submission confirmations.
+- Grading notifications.
+- Enrollment confirmations.
+- Certificate notifications.
+- Account notifications.
+
+Email delivery should be implemented through a secure provider integration if credentials are supplied.
+
+Never expose email provider secrets.
+
+If email delivery is not configured, in-app notifications should continue to work.
+
+Provide a clean email service abstraction.
+
+Create professional email templates for important events.
+
+Do not send unnecessary emails.
+
+---
+
+# 29. SEARCH AND DISCOVERY
+
+Implement meaningful platform-wide course discovery.
+
+Support:
+
+- Course search.
+- Instructor search.
+- Category filtering.
+- Difficulty filtering.
+- Language filtering.
+- Duration filtering.
+- Sorting.
+- Relevant recommendations.
+
+Build an efficient search architecture.
+
+Start with PostgreSQL search capabilities where appropriate.
+
+Do not introduce an expensive external search service unless justified by scale.
+
+Search must work with actual database records.
+
+---
+
+# 30. INTERNATIONALIZATION AND GLOBAL ACCESSIBILITY
+
+This is a GLOBAL online university.
+
+Do not design it as though every learner lives in one country.
+
+Prepare the application for international use.
+
+Support:
+
+- Configurable display language.
+- Translation-ready text architecture.
+- Currency formatting.
+- Localized date formatting.
+- Time-zone-aware deadlines.
+- International phone number formats where needed.
+- Multiple course languages.
+- Captions and transcripts.
+- Responsive layouts for longer translated text.
+
+Use UTC for stored timestamps and appropriate local-time conversion for display.
+
+Do not assume a single currency.
+
+Do not hardcode one country's date format throughout the application.
+
+Build the foundation so additional languages and regions can be supported later.
+
+---
+
+# 31. CONTENT QUALITY AND REALISTIC DATA
+
+Make the platform look and feel like a real university.
+
+Create realistic demonstration content.
+
+For example, include courses such as:
+
+- Introduction to Computer Science.
+- Full-Stack Web Development.
+- Data Structures and Algorithms.
+- Artificial Intelligence Fundamentals.
+- Data Science and Analytics.
+- Cybersecurity Essentials.
+- Cloud Computing.
+- Software Engineering.
+- Business Administration.
+- Digital Marketing.
+- Financial Literacy.
+- Communication Skills.
+
+Each sample course should have:
+
+- A believable description.
+- Learning outcomes.
+- Course requirements.
+- Modules.
+- Lessons.
+- Estimated duration.
+- Appropriate difficulty.
+- Instructor information.
+- Relevant images.
+
+Use realistic but clearly identified sample instructor profiles.
+
+Do not copy actual instructors' identities or images without permission.
+
+Use properly licensed assets, original illustrations, or suitable placeholders.
+
+Do not generate fake reviews that are presented as genuine student reviews.
+
+Sample data must be replaceable through the database and administration interface.
+
+---
+
+# 32. LEGAL AND INSTITUTIONAL PAGES
+
+Build the appropriate supporting pages:
+
+- About the University.
+- Contact.
+- Help Center.
+- Frequently Asked Questions.
+- Privacy Policy.
+- Terms of Service.
+- Cookie Information where applicable.
+- Refund Policy if payments are enabled.
+- Academic Policies.
+- Certificate Verification.
+
+Use editable institutional content.
+
+Make it clear that policies require review and customization before a real institution launches.
+
+Do not claim the university is accredited unless that has been verified and supplied.
+
+---
+
+# 33. ERROR HANDLING AND APPLICATION RELIABILITY
+
+I do not want an application that looks good only when everything goes perfectly.
+
+Handle unexpected situations carefully.
+
+Implement:
+
+- Global error boundaries.
+- API error handling.
+- Authentication failure handling.
+- Database connection error handling.
+- Upload failures.
+- Invalid form submissions.
+- Missing course content.
+- Video playback errors.
+- Payment errors.
+- Session expiration.
+- Permission errors.
+- Network interruptions.
+
+Every important screen must have:
+
+- Loading state.
+- Success state where appropriate.
+- Empty state.
+- Error state.
+- Recovery behavior.
+
+Do not leave blank screens.
+
+Do not silently ignore important errors.
+
+Use clear messages for users and useful diagnostics for developers.
+
+Never expose internal stack traces, secret values, SQL details, or sensitive backend information to users.
+
+---
+
+# 34. CLEAN CODE AND ENGINEERING STANDARDS
+
+This requirement is extremely important.
+
+Write clean, pure, professional, maintainable code.
+
+I want code that another experienced developer can inspect and understand.
+
+Use:
+
+- TypeScript strict mode.
+- Clear naming conventions.
+- Small, focused components.
+- Reusable logic.
+- Separation of concerns.
+- Explicit types.
+- Centralized configuration.
+- Proper error handling.
+- Consistent formatting.
+- Meaningful comments.
+- Proper abstractions.
+- Predictable state management.
+
+Avoid:
+
+- Giant components.
+- Duplicate code.
+- Unnecessary abstraction.
+- Excessive dependencies.
+- Unnecessary files.
+- Uncontrolled global state.
+- Excessive use of any.
+- TypeScript suppression directives.
+- Placeholder functions.
+- Empty event handlers.
+- Fake APIs.
+- Hardcoded credentials.
+- Unnecessary console logs.
+- Dead code.
+- Unused dependencies.
+- Inconsistent styling.
+- Fragile relative imports.
+- Circular dependencies.
+
+Do not solve errors by disabling important compiler checks.
+
+Do not remove tests to make a build pass.
+
+Do not hide failing functionality.
+
+Every file should have a clear responsibility.
+
+---
+
+# 35. PROJECT FILE STRUCTURE
+
+Create a clean and reasonable project structure.
+
+Avoid creating too many files.
+
+The following is a suggested architecture. Improve it if you have a genuinely better solution.
+
+src/
+  app/
+    App.tsx
+    router/
+    providers/
+    config/
+
+  components/
+    ui/
+    layout/
+    navigation/
+    feedback/
+    forms/
+
+  features/
+    auth/
+    home/
+    courses/
+    learning/
+    dashboard/
+    assignments/
+    quizzes/
+    certificates/
+    instructors/
+    administration/
+    notifications/
+    profile/
+    settings/
+
+  services/
+    supabase/
+    auth/
+    courses/
+    enrollments/
+    progress/
+    assignments/
+    certificates/
+    storage/
+    notifications/
+
+  hooks/
+  stores/
+  schemas/
+  types/
+  utils/
+  data/
+  styles/
+
+supabase/
+  migrations/
+  seed.sql
+  functions/
+
+public/
+  images/
+  icons/
+  fonts/
+
+tests/
+
+Root configuration:
+
+- package.json
+- tsconfig.json
+- vite.config.ts
+- eslint.config.js
+- .gitignore
+- .env.example
+- README.md
+- LICENSE
+
+You may adjust the organization when necessary.
+
+Keep the architecture practical and understandable.
+
+---
+
+# 36. LOCAL DEVELOPMENT MUST WORK IMMEDIATELY
+
+This is an essential requirement.
+
+I use Visual Studio Code on Windows.
+
+The project must be straightforward to run locally.
+
+When I clone or download the repository and open it in VS Code, I should have a clear path to getting it running.
+
+Provide:
+
+- Exact Node.js requirements.
+- Package manager requirements.
+- Installation instructions.
+- Environment configuration instructions.
+- Database setup instructions.
+- Migration instructions.
+- Seed instructions.
+- Development startup command.
+- Production build command.
+- Testing commands.
+
+Do not assume I am using Ubuntu or Linux.
+
+Use cross-platform scripts wherever possible.
+
+The application must start through a straightforward command such as:
+
+npm run dev
+
+The application must also support:
+
+npm run build
+
+npm run preview
+
+npm run lint
+
+npm run typecheck
+
+npm run test
+
+Provide these scripts where applicable.
+
+If backend credentials have not yet been supplied, provide a clearly identified local development mode that allows the interface and supported workflows to be tested using realistic development data.
+
+However, never silently pretend that local demo data is a connected production backend.
+
+Clearly distinguish:
+
+- Local development mode.
+- Connected backend mode.
+- Production mode.
+
+When Supabase is configured, the application must use the actual backend.
+
+Do not make local development dependent on deployment to Vercel.
+
+---
+
+# 37. GITHUB READINESS
+
+Prepare the project to be pushed directly to GitHub.
+
+Include:
+
+- Professional README.
+- .gitignore.
+- LICENSE.
+- .env.example.
+- Clean project structure.
+- Setup instructions.
+- Architecture documentation.
+- Database documentation.
+- Feature documentation.
+- Deployment documentation.
+
+The README must be exceptionally detailed.
+
+Include:
+
+1. Project introduction.
+2. Product vision.
+3. Feature overview.
+4. Screenshots section with clear placeholders if screenshots are not yet available.
+5. Technology stack.
+6. Architecture overview.
+7. Folder structure.
+8. Prerequisites.
+9. Installation.
+10. Environment configuration.
+11. Supabase setup.
+12. Database migration instructions.
+13. Seed data instructions.
+14. Running locally.
+15. Available scripts.
+16. Authentication setup.
+17. Storage configuration.
+18. Payment configuration if applicable.
+19. Testing.
+20. Production build.
+21. Vercel deployment.
+22. Netlify deployment.
+23. Security considerations.
+24. Troubleshooting.
+25. Contribution guidelines.
+26. License information.
+
+Do not include real secrets in documentation.
+
+Make the repository look like a serious professional software engineering project.
+
+---
+
+# 38. VERCEL AND NETLIFY DEPLOYMENT
+
+The project must be deployment-ready.
+
+I want to be able to push it to GitHub and deploy it online with minimal configuration.
+
+Support both:
+
+## Vercel
+
+Configure:
+
+- Correct build command.
+- Correct output directory.
+- Environment variables.
+- SPA routing if necessary.
+- Appropriate caching.
+- Security headers.
+- Production asset paths.
+
+## Netlify
+
+Configure:
+
+- Correct build command.
+- Correct output directory.
+- SPA redirects.
+- Environment variables.
+- Security headers.
+- Appropriate caching.
+
+Use the simplest compatible deployment architecture.
+
+Since the application uses Supabase for backend services, avoid requiring a permanently running custom server unless a feature genuinely needs one.
+
+Any server-side functionality must have a deployment-compatible implementation.
+
+Do not use local filesystem storage for persistent production records.
+
+Ensure that production data is stored in the proper backend services.
+
+Document which environment variables are public and which are secret.
+
+Never place private keys in VITE_ prefixed variables or browser-accessible code.
+
+Test the actual production build before declaring deployment readiness.
+
+---
+
+# 39. AUTOMATED TESTING AND QUALITY ASSURANCE
+
+Test the application extensively.
+
+Do not assume that a successful build means the platform is finished.
+
+Implement meaningful tests.
+
+## Unit tests
+
+Test:
+
+- Validation.
+- Utility functions.
+- Progress calculations.
+- Enrollment logic.
+- Course status logic.
+- Quiz scoring.
+- Permission helpers.
+- Certificate eligibility logic.
+
+## Integration tests
+
+Test:
+
+- Authentication workflows.
+- Course retrieval.
+- Enrollment.
+- Lesson progress.
+- Assignment submission.
+- Quiz attempts.
+- Certificate generation.
+- Administrative operations.
+
+Use an appropriate isolated test environment.
+
+Do not run destructive tests against production data.
+
+## Browser tests
+
+Use Playwright to test important user journeys.
+
+Student journey:
+
+1. Visit the homepage.
+2. Browse courses.
+3. Open a course.
+4. Register or sign in.
+5. Enroll.
+6. Open the learning dashboard.
+7. Start a lesson.
+8. Complete a lesson.
+9. Submit an assignment.
+10. Complete a quiz.
+11. View progress.
+12. Access a certificate when eligible.
+
+Instructor journey:
+
+1. Sign in.
+2. Open instructor dashboard.
+3. Create a course.
+4. Add modules.
+5. Add lessons.
+6. Submit for review.
+7. View students.
+8. Review submissions.
+9. Grade work.
+
+Administrator journey:
+
+1. Sign in with an authorized admin account.
+2. Review pending courses.
+3. Approve or reject a course.
+4. Manage users.
+5. Manage categories.
+6. View platform statistics.
+
+Test responsive behavior.
+
+Test unauthorized access.
+
+Test invalid inputs.
+
+Test error states.
+
+Test production build output.
+
+Run all available checks and fix discovered issues.
+
+Do not claim tests passed unless they actually ran.
+
+---
+
+# 40. FINAL PERFORMANCE AND SECURITY AUDIT
+
+Before completion, perform a dedicated review.
+
+## Performance
+
+Inspect:
+
+- Bundle size.
+- JavaScript loading.
+- Image loading.
+- Database queries.
+- Unnecessary rendering.
+- Memory leaks.
+- Slow navigation.
+- Large dependencies.
+- Poor loading states.
+- Inefficient search.
+- Excessive network requests.
+
+## Security
+
+Inspect:
+
+- Environment variables.
+- Exposed credentials.
+- RLS policies.
+- Role authorization.
+- Storage permissions.
+- File uploads.
+- Input validation.
+- API authorization.
+- Payment verification.
+- Dependency vulnerabilities.
+- Security headers.
+- Authentication flows.
+
+Fix all critical and high-priority issues discovered.
+
+Document any remaining limitations honestly.
+
+---
+
+# 41. FUTURE-READY ARCHITECTURE
+
+Although the initial implementation should remain lightweight, prepare the architecture for future expansion.
+
+Possible future capabilities:
+
+- Live online classes.
+- Video conferencing.
+- Real-time classroom sessions.
+- Interactive whiteboards.
+- Discussion communities.
+- AI learning assistants.
+- AI-generated study plans.
+- Personalized course recommendations.
+- Advanced learning analytics.
+- Mobile applications.
+- Offline learning.
+- Multi-university support.
+- Institutional subscriptions.
+- Enterprise learning.
+- Instructor monetization.
+- International payment systems.
+- More advanced examination systems.
+
+Do not build all these advanced features unnecessarily in the initial version.
+
+However, avoid architectural decisions that make them unnecessarily difficult to implement later.
+
+Build clean integration boundaries.
+
+---
+
+# 42. FINAL PRODUCT ACCEPTANCE REQUIREMENTS
+
+The application is not complete merely because the homepage and dashboards look attractive.
+
+The finished product must satisfy the following requirements:
+
+- The public website works.
+- Registration works when authentication is configured.
+- Login works.
+- Logout works.
+- Sessions work correctly.
+- Role-based authorization works.
+- Course discovery works.
+- Course details work.
+- Enrollment works.
+- Student dashboards use real records.
+- Instructor dashboards work.
+- Course creation works.
+- Course editing works.
+- Course approval works.
+- Lessons work.
+- Video playback works for configured sources.
+- Progress tracking works.
+- Assignments work.
+- Submission handling works.
+- Quizzes work.
+- Quiz scoring works.
+- Certificates work.
+- Certificate verification works.
+- Administrative management works.
+- Notifications work where implemented.
+- File storage works when configured.
+- Mobile layouts work.
+- Accessibility requirements are addressed.
+- Error states are implemented.
+- Security policies are in place.
+- Database migrations are supplied.
+- Local development works.
+- GitHub repository is prepared.
+- Production build succeeds.
+- Vercel deployment is prepared.
+- Netlify deployment is prepared.
+- README is complete.
+
+There must be no knowingly broken primary workflows.
+
+There must be no fake success messages.
+
+There must be no decorative controls pretending to be functional.
+
+There must be no exposed secrets.
+
+There must be no important feature that exists only as a static screenshot.
+
+---
+
+# 43. HOW I EXPECT YOU TO EXECUTE THIS PROJECT
+
+This is a one-shot, complete-product assignment.
+
+I do not want you to stop after creating a plan, wireframe, architecture document, or landing page.
+
+I want you to actually build the application.
+
+You have permission to make professional implementation decisions without asking me to approve every small design or technical choice.
+
+Take as much time as your environment permits to plan, implement, inspect, test, refine, and complete the application.
+
+Do not artificially limit the work to a small demonstration.
+
+Do not omit major functionality simply to finish faster.
+
+Do not replace backend features with static mockups when the real implementation is possible.
+
+However, be intelligent about external dependencies.
+
+If a backend service, API key, provider account, or external credential is unavailable:
+
+1. Build everything that does not require it.
+2. Create the proper integration architecture.
+3. Create the necessary configuration documentation.
+4. Provide a useful local development alternative.
+5. Clearly identify the exact remaining configuration.
+6. Ask me for the necessary credential only when it is genuinely needed.
+
+Do not invent credentials or claim an external integration is operational when it is not.
+
+## IMPORTANT: WORK AUTONOMOUSLY
+
+Do not stop after describing what you intend to build.
+
+Do not ask me to approve each development phase.
+
+Do not deliver only a collection of code snippets.
+
+Work through the entire implementation in a controlled manner.
+
+Inspect your generated files.
+
+Check imports.
+
+Check package compatibility.
+
+Check TypeScript types.
+
+Check database relationships.
+
+Check authentication.
+
+Check permissions.
+
+Check responsiveness.
+
+Check functionality.
+
+Check the production build.
+
+Fix mistakes before proceeding.
+
+If your environment supports terminal execution, use it to install dependencies, run the application, inspect errors, run tests, and verify the build.
+
+If your environment supports browser preview, inspect the actual application.
+
+If your environment has limitations, work around them intelligently and clearly document what could not be verified.
+
+When you encounter an error, investigate the actual cause instead of applying random fixes.
+
+Never introduce additional complexity just to hide an error.
+
+---
+
+# 44. THE MOST IMPORTANT FINAL INSTRUCTION
+
+I want you to create an application that exceeds ordinary expectations.
+
+Think about the experience of a real student using the platform every day.
+
+Think about an instructor managing several courses.
+
+Think about an administrator managing a growing international university.
+
+Every person should have a well-designed environment that makes their work easy.
+
+The platform must be beautiful but not unnecessarily flashy.
+
+Powerful but not unnecessarily complicated.
+
+Feature-rich but not cluttered.
+
+Secure but not difficult to use.
+
+Flexible but not overengineered.
+
+Lightweight but not incomplete.
+
+Modern but not dependent on unnecessary libraries.
+
+Professional but still welcoming.
+
+Use pure, clean, carefully structured code.
+
+Make every important interaction meaningful.
+
+Make every important feature genuinely functional.
+
+Make the entire platform data-driven.
+
+Keep sensitive information private.
+
+Make the application easy to run in Visual Studio Code on Windows.
+
+Make it straightforward to push to GitHub.
+
+Make deployment to Vercel and Netlify as simple as possible.
+
+Make the database, authentication, storage, and external service integrations replaceable and properly documented.
+
+Do not sacrifice code quality to meet an artificial deadline.
+
+Do not claim perfection or zero errors without verification. Instead, use every available testing and validation method to eliminate as many errors as possible.
+
+I want the strongest, most complete, most maintainable, most secure, and most polished implementation you can produce.
+
+**BUILD THE COMPLETE GLOBAL ONLINE UNIVERSITY PLATFORM NOW.**
+
+Your first output should briefly establish the final architecture and identify any genuinely required external credentials, but do not stop there. Proceed directly into implementing the entire application.
+
+Deliver the actual working project, not merely recommendations about how to build it.
+
+The final result should be something that a serious software engineering team would be proud to maintain, demonstrate, and eventually launch to real users.
